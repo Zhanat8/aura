@@ -1,0 +1,104 @@
+:root{--bg:#f6f1ea;--ink:#2b231d;--sand:#b89c7d;--sand-l:#e9ded0;--dark:#211b17}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font:300 17px/1.65 Jost,sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",serif;font-weight:400;line-height:1.1}
+h1{font-size:clamp(44px,7vw,88px);margin:12px 0 22px}
+h2{font-size:clamp(34px,5vw,56px);margin-bottom:32px}
+h3{font-size:28px;font-weight:600}
+em{color:#96765a}
+.top{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:rgba(246,241,234,.92);backdrop-filter:blur(10px)}
+.logo{font:400 28px/1 "Cormorant Garamond",serif;letter-spacing:.18em;text-decoration:none}
+.logo small{display:block;font:300 9px Jost,sans-serif;letter-spacing:.35em;text-transform:uppercase;margin-top:4px}
+nav{display:flex;gap:30px;align-items:center}
+nav a{text-decoration:none}
+.btn{display:inline-block;background:var(--ink);color:#fff;padding:13px 28px;border-radius:40px;text-decoration:none;transition:.3s}
+.btn:hover{background:#96765a}
+.link{padding:6px 0;border-bottom:1px solid var(--sand);text-decoration:none}
+section{padding:80px 5vw;max-width:1240px;margin:auto}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:6vw;align-items:center;min-height:calc(100vh - 80px);padding-top:30px}
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:13px}
+.actions{display:flex;flex-wrap:wrap;gap:26px;align-items:center;margin-top:32px}
+.ph{position:relative;overflow:hidden;background:linear-gradient(150deg,var(--sand-l),var(--sand));aspect-ratio:4/5;border-radius:20px}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;transition:transform .6s}
+.ph:hover img{transform:scale(1.05)}
+.ph figcaption{position:absolute;inset:auto 0 16px;text-align:center;font-size:12px;opacity:.6}
+.arch{border-radius:500px 500px 20px 20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;gap:12px;background:#fff;padding:32px;border-radius:20px}
+.card a{margin-top:auto;text-decoration:none;color:#96765a;font-weight:500}
+.num{color:var(--sand);font-size:13px}
+.accent{background:var(--dark);color:#f6f1ea}.accent a{color:var(--sand-l)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.about .ph{aspect-ratio:5/4}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.contacts{text-align:center;background:var(--dark);color:#f6f1ea;border-radius:32px;max-width:1140px;width:90%}
+.contacts .actions{justify-content:center}
+.contacts .btn{background:var(--sand);color:var(--dark)}
+.contacts em{color:var(--sand)}
+footer{text-align:center;padding:40px 5vw 100px;font-size:14px;opacity:.7}
+.burger,.float{display:none}
+.js .reveal{opacity:0;transform:translateY(24px);transition:.7s}
+.js .reveal.show{opacity:1;transform:none}
+@media(max-width:800px){
+.burger{display:block;background:none;border:0;padding:8px}
+.burger span{display:block;width:26px;height:1.5px;background:var(--ink);margin:6px}
+nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:24px;background:var(--bg);box-shadow:0 20px 30px #0001}
+nav.open{display:flex}
+.hero,.about{grid-template-columns:1fr}
+.hero{min-height:0}
+.gallery{grid-template-columns:1fr 1fr;gap:10px}
+section{padding:56px 5vw}
+.float{display:block;position:fixed;left:5vw;right:5vw;bottom:14px;text-align:center;z-index:9;box-shadow:0 8px 24px #0004}
+}
+.price{list-style:none;margin-bottom:12px}
+.price li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--sand-l)}
+.price b{font-weight:500;white-space:nowrap}
+.accent{grid-column:1/-1}
+
+/* тёмная главная */
+:root{--bg:#1d1714;--ink:#f3ece3;--sand:#c3a583;--sand-l:#ffffff1a;--dark:#2b221d}
+em,.card a{color:var(--sand)}
+.top{background:rgba(29,23,20,.88)}
+.btn{background:var(--ink);color:#1d1714}
+.btn:hover{background:var(--sand);color:#1d1714}
+.card{background:#ffffff0a;border:1px solid #ffffff14}
+.accent{background:var(--dark)}
+.ph{background:linear-gradient(160deg,#5a483a,#2b221d)}
+.contacts{border:1px solid #ffffff14}
+h1{font-family:Jost,sans-serif;font-weight:200;font-size:clamp(46px,6.4vw,84px)}
+h1 span{display:block;font:400 1.05em/1.1 Caveat,cursive;color:var(--sand);margin-top:6px}
+.hero{background:radial-gradient(circle at 75% 45%,#c3a58326,transparent 45%)}
+.portrait{position:relative;width:min(100%,430px);justify-self:center}
+.oval{border-radius:50%;aspect-ratio:3/4;display:grid;place-items:center}
+.oval b{font:400 150px "Cormorant Garamond",serif;color:#c3a58366}
+.ring{position:absolute;inset:-4% -7%;border:1px solid #c3a58366;border-radius:50%;transform:rotate(6deg);animation:sway 9s ease-in-out infinite alternate}
+.ring.two{border-style:dashed;border-color:#c3a58340;transform:rotate(-7deg);animation-direction:alternate-reverse}
+@keyframes sway{from{rotate:-4deg}to{rotate:4deg}}
+.note{position:absolute;left:-30px;top:12%;z-index:2;font:400 28px Caveat,cursive;rotate:-9deg}
+.strip{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid #ffffff1f}
+.strip li+li{border-left:1px solid #ffffff1f}
+.strip a{display:block;text-align:center;padding:24px 10px;text-decoration:none;font:400 26px "Cormorant Garamond",serif}
+.strip small{display:block;font:300 14px Jost,sans-serif;color:var(--sand)}
+@media(max-width:800px){
+.burger span{background:var(--ink)}
+nav{background:var(--bg)}
+.portrait{width:74%;margin-top:20px}
+.note{left:-12%;font-size:22px}
+.strip{grid-template-columns:1fr 1fr}
+.strip li:nth-child(3){border-left:0}
+.strip li:nth-child(n+3){border-top:1px solid #ffffff1f}
+}
+@media(prefers-reduced-motion:reduce){.ring{animation:none}}
+
+.oval{aspect-ratio:1}
+.portrait{width:min(100%,460px)}
+.ring{inset:-7%}
+.note{left:-20px;top:-9%}
+@media(max-width:800px){.portrait{width:74%;margin-top:44px}.note{left:-8%;top:-18%}}
+
+/* свечение вокруг круга, без обрезки краями блока */
+.hero{background:none}
+.portrait::before{content:"";position:absolute;inset:-60%;z-index:-1;pointer-events:none;background:radial-gradient(circle closest-side,#c3a58333,#c3a58314 55%,transparent)}
+main{overflow-x:clip}
